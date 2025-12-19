@@ -1,0 +1,13 @@
+# Dependencies
+node_modules
+
+# Compiled output
+dist
+
+# Logs
+*.log
+
+# Lock files
+pnpm-lock.yaml
+package-lock.json
+yarn.lock

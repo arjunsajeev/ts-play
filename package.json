@@ -1,0 +1,27 @@
+{
+  "name": "ts-play",
+  "version": "1.0.0",
+  "description": "A minimal TypeScript playground for experimenting with TypeScript features",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "tsc --watch",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "clean": "rm -rf dist",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "keywords": [
+    "typescript",
+    "playground",
+    "experiments"
+  ],
+  "author": "Arjun Sajeev",
+  "license": "MIT",
+  "packageManager": "pnpm@10.26.0",
+  "devDependencies": {
+    "prettier": "^3.7.4",
+    "typescript": "^5.9.3"
+  }
+}
